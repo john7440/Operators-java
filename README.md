@@ -1,40 +1,28 @@
-# Exercice 6 : Les Opérations
+# Les opérations en Java
 
-### 1. 6.1 : Réaliser une classe Operation qui regroupe les méthodes Add, Sub, Mul et Div
- permettant de réaliser les opérations basiques telles que:
- 
-  → System.out.println(add(5,2)); va afficher 7
-  
-  → System.out.println(sub(5,2)); va afficher 3
-  
-  → Comment gérez vous le cas suivant : 
-      System.out.println(div(3,0)); 
+Solutions de l’exercice 6 : calcul entier, parcours de tableaux et de matrices, affichage en console et récursivité.
 
-        java Operators
+## Exercices
 
-### 2. 6.2 : Trouver un moyen de dessiner un triangle sur la console, il en existe au moins 2:
+| Classe | Démonstration |
+| --- | --- |
+| `Operators` | Addition, soustraction, multiplication et division entière. En cas de division par zéro, l’implémentation renvoie le dividende : c’est un choix de cet exercice. |
+| `Pattern` | Affichage de triangles dans la console. |
+| `SumMaxArray` | Recherche des deux plus grandes valeurs puis calcul de leur somme. L’exemple fourni affiche `90`. |
+| `SumAndSubMatrix` | Addition et soustraction de matrices de mêmes dimensions. |
+| `MultiplyMatrixByScalar` | Multiplication des éléments d’une matrice par un scalaire. |
+| `Recursive` | Calcul d’une factorielle par récursion. |
 
-        java Pattern
+## Compilation et exécution
 
-### 3. 6.3 : Écrire un code qui doit, pour un tableau contenant X nombres donné, retourner la 
-somme des 2 plus grands nombres présent dans ce tableau. Exemple : avec le tableau 78, 6, -
-250, 2, 12, 9, le résultat sera 90:
+Avec un JDK installé, depuis la racine du dépôt :
 
-        java SumMaxArray
+```bash
+javac -encoding UTF-8 -d out src/fr/ex/operation/*.java
+java -cp out fr.ex.operation.Operators
+java -cp out fr.ex.operation.SumMaxArray
+```
 
-### 4. 6.4 : Dans une classe Matrix censé représenté une matrice, on souhaite additionner 2 
-matrices via une méthode, assurez-vous qu’elles ont bien le même nombre de colonnes et 
-lignes avant tout pour respecter la formule. + 6.5:
+Remplacez le dernier nom de classe par celui de l’exercice à lancer. Chaque classe contient son propre `main`.
 
-        java SumAndSubMatrix
-
-### 5. 6.6 : puis multiplier par une valeur (appelé scalaire) une matrice, ce qui revient à multiplier 
-tous les éléments d’une matrice par une valeur donné:
-
-        java MultiplyMatrixByScalar
-
-### 6. 6.7 : Ecrire un programme java qui met en œuvre la notion de factorielle telle que n ! = n*(n-1) …*1
-
-        java Recursive
-        
-
+Les [sources](src/fr/ex/operation/) n’utilisent ni Maven ni dépendance externe. Les exemples sont des démonstrations en console, pas une suite de tests automatisés.
